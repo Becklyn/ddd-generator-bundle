@@ -1,3 +1,9 @@
+2.3.0
+=====
+* (improvement) Widened `symfony/process` to `^5.1 || ^6.0 || ^7.0` so the bundle can be installed on Symfony 7.
+* (improvement) Declared `symfony/maker-bundle` explicitly at `^1.21`.
+
+
 2.2.1
 =====
 * (improvement) Added support for Symfony 6
