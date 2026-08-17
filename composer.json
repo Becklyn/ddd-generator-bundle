@@ -10,7 +10,7 @@
     ],
     "authors": [
         {
-            "name": "Pascal Gläßer",
+            "name": "Pascal Gl\u00e4\u00dfer",
             "email": "pascal.glaesser1997@gmail.com",
             "homepage": "https://glassp.dev"
         }
@@ -18,7 +18,7 @@
     "require": {
         "ext-json": "*",
         "symfony/maker-bundle": "^1.21",
-        "symfony/process": "^5.1 || ^6.0"
+        "symfony/process": "^5.1 || ^6.0 || ^7.0"
     },
     "require-dev": {
         "php": ">=8.0",
